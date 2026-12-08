@@ -94,8 +94,7 @@ From the repository root, run this command with Docker Desktop or Docker Compose
 docker compose -f docker-compose.yml -f compose.preview.yml up -d --build
 ```
 
-Open http://localhost:5173/?preview=1. Download the sample roster CSV from the
-page, then use **Upload Roster** and **View Roster** on **Sample Course**.
+Open http://localhost:5173/?preview=1. Use **Upload Roster** and **View Roster** on **Sample Course** with the [sample roster CSV](frontend/public/sample-roster.csv).
 This development mode keeps preview uploads in browser memory. The regular
 Docker build serves the authenticated Courses page on the same port.
 

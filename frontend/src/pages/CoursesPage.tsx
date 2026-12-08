@@ -204,7 +204,6 @@ function CoursesPage() {
             </div>
           )}
         </div>
-        {preview && previewRole === 'INSTRUCTOR' && <p><a href="/sample-roster.csv" download>Download sample roster CSV</a></p>}
         {preview && (
           <label className="course-preview">
             Development preview
